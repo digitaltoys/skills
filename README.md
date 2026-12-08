@@ -90,6 +90,14 @@ These skills help you write, refactor, and fix code.
   npx skills@latest add mattpocock/skills/git-guardrails-claude-code
   ```
 
+## Media & Visual Production
+
+- **video-character-sheet-generator** — Create one consistent eight-angle full-body character reference image for AI video generation.
+
+  ~~~
+  npx skills@latest add digitaltoys/skills/video-character-sheet-generator
+  ~~~
+
 ## Writing & Knowledge
 
 - **write-a-skill** — Create new skills with proper structure, progressive disclosure, and bundled resources.
