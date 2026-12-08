@@ -1,4 +1,0 @@
-interface:
-  display_name: "Video Character Sheet Generator"
-  short_description: "Generate consistent 8-view character sheets"
-  default_prompt: "Use $video-character-sheet-generator to create a single eight-view character reference sheet."
